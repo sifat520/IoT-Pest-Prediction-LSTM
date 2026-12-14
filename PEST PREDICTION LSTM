@@ -1,0 +1,29 @@
+# IoT-Based Pest Prediction in Rice Fields Using LSTM
+
+## Overview
+This project presents an IoT-enabled pest prediction system for rice fields, specifically targeting the Yellow Stem Borer. Environmental data (temperature, humidity, rainfall, wind speed) are collected via field sensors and processed using a Long Short-Term Memory (LSTM) network to predict pest outbreaks with 97% accuracy.
+
+## Key Features
+- **IoT Hardware:** NodeMCU (ESP8266), DHT-22 (temperature & humidity), YL-83 (rainfall), wind speed sensor.
+- **Cloud Integration:** Data logged to ThingSpeak for real-time monitoring and MATLAB visualization.
+- **Deep Learning Model:** LSTM network trained on six years of historical weather data (2018–2023) from Sylhet, Bangladesh.
+- **Performance:** 97% accuracy, with strong F-measure, Precision, Recall, Cohen's Kappa, and ROC AUC.
+
+## Methodology
+1. **Data Collection:** Historical weather data (7,784 samples) from Sylhet Weather Office (2018–2022) + field data from BADC, Sylhet (1,000 samples, 2023).
+2. **Feature Engineering:** Temperature, humidity, rainfall, wind speed, sunshine duration.
+3. **Model Training:** LSTM network with binary classification (pest presence/absence).
+4. **Deployment:** Real-time sensor data fed to the model for daily predictions.
+
+## Results
+- **Accuracy:** 97%
+- **Comparison:** Outperforms SVM, Random Forest, and other baseline models.
+- **Impact:** Enables early preventive measures, reducing crop losses.
+
+## Authors    
+- Md. Sifat Islam
+- Sojib Kumar Das
+- Md. Jakaria Hussain
+
+**Supervisor:** Md. Janibul Alam Soeb, Assistant Professor, Sylhet Agricultural University.
+
